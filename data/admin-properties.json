@@ -1,0 +1,78 @@
+{
+  "created": [
+    {
+      "id": "admin-082d1825-77f1-4186-9738-d640a43ad590",
+      "slug": "3-5-bhk-3ad590",
+      "title": "3.5 bhk",
+      "location": "Sade Satra Nali",
+      "microLocation": "Amanora Future Towers",
+      "price": "2.4 CR",
+      "budgetBand": "",
+      "category": "Residential Sale",
+      "intent": "Buy",
+      "propertyType": "Apartment",
+      "configuration": "3.5 BHK",
+      "carpetArea": "1470 sqft",
+      "status": "Available",
+      "image": "/uploads/1784528279751-9e8e1ebc-ced5-4a2e-9032-903807782233.jpg",
+      "gallery": [
+        "/uploads/1784528279751-9e8e1ebc-ced5-4a2e-9032-903807782233.jpg",
+        "/uploads/1784528279756-2036239e-89bc-445a-a942-269f39313cb3.jpg",
+        "/uploads/1784528279757-2b632aa8-fc30-4f78-9ffe-d10076b4b630.jpg",
+        "/uploads/1784528279759-6da2c0a5-6b65-4598-be30-765c6307ae6c.jpg",
+        "/uploads/1784528279760-75321f3f-83cf-49de-9303-e73aa4132b44.jpg",
+        "/uploads/1784528279761-f0eca0af-ce1f-444c-a6d7-2946b9c738d4.jpg",
+        "/uploads/1784528279763-0e46633b-dc68-4815-bf0f-97623db7c790.jpg",
+        "/uploads/1784528279764-37f1f3ac-3b18-4d00-81f0-afaec28e4c42.jpg",
+        "/uploads/1784528279765-efd6914c-79ee-4953-b26d-570ddf880b49.jpg",
+        "/uploads/1784528279766-32ec66c6-a53c-443d-a083-36d38c1ea1a6.jpg",
+        "/uploads/1784528279768-fec29fac-5bf9-467d-a436-aee26b9fd6c5.jpg",
+        "/uploads/1784528279769-f21b2213-d95a-4714-9301-9943f2f511ec.jpg",
+        "/uploads/1784528279771-09520d1b-ae63-498d-9073-f2faed8a994b.jpg",
+        "/uploads/1784528279773-510ce4c3-6fdb-4d72-93e4-332eae512f7b.jpg",
+        "/uploads/1784528279775-4e0e70ed-1604-473e-a8bc-9db7b4e09cb4.jpg",
+        "/uploads/1784528279776-63501b0a-3f89-490c-bded-f04dc527fc5d.jpg",
+        "/uploads/1784528279777-c7defd04-f7b9-4ba1-8b3e-8a54f4b47845.jpg",
+        "/uploads/1784528279778-5bba0ea1-b978-4e61-9e24-59b5ec2ad051.jpg",
+        "/uploads/1784528279780-d97a290d-659e-4fe6-90f2-1c1a92de5451.jpg",
+        "/uploads/1784528279781-0d006308-2fc9-4977-a40f-bc960e09b5ea.jpg",
+        "/uploads/1784528279782-b6f608ed-ed99-4e84-92e3-ccee08fb5d83.jpg"
+      ],
+      "furnishing": "Unfurnished",
+      "parking": "2 covered parkings",
+      "possession": "Immediate",
+      "amenities": [
+        "Township access",
+        "Security",
+        "Lift access",
+        "Open spaces"
+      ],
+      "description": "3.5bhk big size east west facing, view is amenity facing",
+      "landmarks": [
+        "Amanora Park Town",
+        "Sade Satra Nali",
+        "Hadapsar"
+      ],
+      "featured": false,
+      "template": "residential",
+      "listingMeta": {
+        "subscriptionId": "Admin",
+        "listingPack": "Manual",
+        "listingId": "",
+        "postedOn": "",
+        "expiryOn": "",
+        "verificationDone": false,
+        "photoCount": 21,
+        "videoCount": 0,
+        "voiceoverAvailable": false,
+        "currentCredits": 0,
+        "totalCreditsApplied": 0,
+        "localityPercentile": "NA",
+        "views": "NA",
+        "responses": "NA"
+      }
+    }
+  ],
+  "overrides": {},
+  "deletedIds": []
+}

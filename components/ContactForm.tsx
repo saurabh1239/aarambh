@@ -85,7 +85,7 @@ export function ContactForm({ propertyTitle }: ContactFormProps) {
 
       {submitted ? (
         <p className="mt-5 rounded-lg bg-emerald-50 px-4 py-3 text-sm font-semibold text-emerald-800">
-          Thank you. Your enquiry has been submitted to the backend template.
+          Thank you. Your enquiry has been sent to Aarambh Realty.
         </p>
       ) : null}
 

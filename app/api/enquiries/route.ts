@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 
+import { sendEnquiryEmail } from "@/lib/email";
 import { createEnquiry } from "@/lib/enquiry-store";
 import type { EnquiryPayload } from "@/types";
 
@@ -51,7 +52,16 @@ export async function POST(request: Request) {
       source: body.source ?? "website-form"
     });
 
-    return NextResponse.json({ ok: true, enquiry }, { status: 201 });
+    let emailSent = false;
+
+    try {
+      const emailResult = await sendEnquiryEmail(enquiry);
+      emailSent = emailResult.sent;
+    } catch (error) {
+      console.error("Failed to send enquiry email", error);
+    }
+
+    return NextResponse.json({ ok: true, enquiry, emailSent }, { status: 201 });
   } catch {
     return NextResponse.json(
       {
